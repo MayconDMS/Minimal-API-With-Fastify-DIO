@@ -2,6 +2,8 @@
 
 # 🏎️ Minimal API com Fastify
 
+[🇧🇷 Português](./README.md) • [🇺🇸 English](./README.en.md)
+
 **Uma API REST minimalista em TypeScript usando Fastify para listar equipes e pilotos de Fórmula 1**
 
 [![Node.js](https://img.shields.io/badge/Node.js-v20+-339933?style=flat-square&logo=node.js)](https://nodejs.org/)
